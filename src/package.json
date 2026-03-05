@@ -1,0 +1,9 @@
+{
+  "name": "make10000hours",
+  "private": true,
+  "scripts": {
+    "test:api": "cd api && bun test",
+    "test:frontend": "cd frontend && npx vitest run",
+    "test:all": "npm run test:api && npm run test:frontend"
+  }
+}

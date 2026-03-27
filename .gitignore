@@ -74,15 +74,31 @@ __pycache__
 prompt.md
 ck.md
 
-# Agent memory (project scope)
-.claude/agent-memory/
+# Claude/AI tooling
+.claude/
+.opencode/
+.repomixignore
+CLAUDE.md
+AGENTS.md
 
-# Hook diagnostics logs
-.claude/hooks/.logs/
+# IDE
+.vscode/
 
-# Gemini CLI settings (symlink to .claude/.mcp.json)
-.gemini/settings.json
-.claude/settings.bak.json
+# Plans (local only)
+plans/
+
+# Docker (production only, not needed in repo)
+docker/
+
+# Build/release artifacts
+release-manifest.json
+
+# Credentials (NEVER commit)
+supabase-setup-credential.txt
+
+# Gemini CLI settings
+.gemini/
+
 # External repos for study/reference
 external/
 
